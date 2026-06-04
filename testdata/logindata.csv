@@ -1,3 +1,0 @@
-testName,email,password,expected
-Valid login,raj@yopmail.com,Pass@123,success
-Invalid login,abcxyz@xyz.com,abcxyx,failure
